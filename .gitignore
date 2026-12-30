@@ -2,8 +2,4 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
-data/*.tle
-data/*.txt
 data/groups/
-orekit-data*.zip
-orekit-data/
