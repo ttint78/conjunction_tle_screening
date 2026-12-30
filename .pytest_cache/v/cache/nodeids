@@ -1,0 +1,18 @@
+[
+  "tests/test_config.py::test_default_config_values",
+  "tests/test_config.py::test_invalid_config_raises",
+  "tests/test_filters.py::test_apogee_perigee_filters_disjoint_shells_and_keeps_overlapping",
+  "tests/test_filters.py::test_hoots_filters_crossed_eccentric_orbits_and_bypasses_coplanar_and_heo",
+  "tests/test_filters.py::test_smart_sieve_flags_long_term_formation_pair",
+  "tests/test_filters.py::test_zero_miss_against_bruteforce_polar_crossing_and_heo_speed",
+  "tests/test_orekit_refinement.py::test_orekit_guards_low_vrel_non_short_term_encounter",
+  "tests/test_orekit_refinement.py::test_orekit_refines_exact_polar_crossing",
+  "tests/test_pipeline.py::test_one_vs_all_matches_all_vs_all_subset_and_exports_reports",
+  "tests/test_probability.py::test_nasa_dilution_region_and_risk_levels",
+  "tests/test_probability.py::test_numeric_pc_matches_orekit_alfano_2005_and_alfriend_1999_max",
+  "tests/test_probability.py::test_rtn_rotation_and_b_plane_orthogonality",
+  "tests/test_tle_loader.py::test_parse_epoch_and_valid_tle",
+  "tests/test_tle_loader.py::test_stage0_rejects_checksum_eccentricity_low_perigee_and_dedupes",
+  "tests/test_tle_loader.py::test_stage0_rejects_stale_old_and_future_over_120h",
+  "tests/test_tle_loader.py::test_stratified_sample_preserves_minor_regimes"
+]
