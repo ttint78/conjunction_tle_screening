@@ -1,0 +1,244 @@
+{
+  "disclaimer": "声明（参考 NASA-SP-20205011318 Rev 2, Vol 2 Appendix E & M）：TLE/SGP4 不含误差协方差矩阵（LEO >500 km 历元至 72h 典型误差约 600 m–3 km）。本报告中的 Pc 与 Pc_max 基于假设的经验 RTN 协方差模型计算，仅用于粗筛教学、态势感知与算法验证，绝不可直接作为真实航天器机动规避决策依据。",
+  "reference_time_utc": "2026-12-30T06:02:11.936337+00:00",
+  "mode": "ONE_VS_ALL",
+  "primary_norad_ids": [
+    46496
+  ],
+  "regime_counts": {
+    "GEO": 16,
+    "HEO": 6,
+    "LEO_HIGH": 32,
+    "LEO_LOW": 684,
+    "LEO_MID": 251,
+    "MEO": 11
+  },
+  "config": {
+    "duration_hours": 24.0,
+    "step_seconds": 20.0,
+    "miss_distance_km": 10.0,
+    "combined_radius_m": 20.0,
+    "max_eccentricity": 0.99,
+    "min_perigee_alt_km": 120.0,
+    "max_tle_age_hours": 120.0,
+    "ap_extra_margin_km": 25.0,
+    "ap_eccentricity_margin_scale": 50.0,
+    "ap_age_margin_km_per_day": 2.0,
+    "enable_hoots": true,
+    "hoots_coplanar_deg": 0.5,
+    "hoots_max_eccentricity": 0.7,
+    "hoots_extra_margin_km": 20.0,
+    "grid_extra_margin_km": 5.0,
+    "enable_smart_sieve": true,
+    "sieve_extra_margin_km": 1.0,
+    "max_merge_gap_steps": 1,
+    "window_padding_steps": 1,
+    "max_short_term_window_s": 1200.0,
+    "min_short_term_vrel_km_s": 0.1,
+    "refine_scan_samples": 25,
+    "refine_time_tol_s": 0.0001,
+    "covariance": {
+      "sigma_r_base_m": 100.0,
+      "sigma_r_rate_m_per_h": 2.0,
+      "sigma_t_base_m": 500.0,
+      "sigma_t_rate_m_per_h": 30.0,
+      "sigma_n_base_m": 100.0,
+      "sigma_n_rate_m_per_h": 2.0,
+      "max_sigma_m": 50000.0
+    }
+  },
+  "stage0": {
+    "total_raw": 1701,
+    "kept": 1410,
+    "malformed_or_checksum": 85,
+    "high_eccentricity": 0,
+    "low_perigee": 0,
+    "stale_epoch": 176,
+    "sgp4_init_error": 0,
+    "duplicate_norad": 30,
+    "max_tle_age_hours": 120.0,
+    "stale_examples": [
+      {
+        "norad_id": 43823,
+        "name": "0 GEO-KOMPSAT-2A",
+        "epoch_utc": "2026-12-24T09:36:59.463072+00:00",
+        "age_hours": 140.42
+      },
+      {
+        "norad_id": 59051,
+        "name": "0 METEOR M2-4",
+        "epoch_utc": "2026-12-23T04:35:17.387808+00:00",
+        "age_hours": 169.45
+      },
+      {
+        "norad_id": 46458,
+        "name": "0 JILIN-01 GAOFEN 3F",
+        "epoch_utc": "2026-12-22T19:48:15.656544+00:00",
+        "age_hours": 178.23
+      },
+      {
+        "norad_id": 64095,
+        "name": "0 COSMOS 2588",
+        "epoch_utc": "2026-12-22T16:52:53.923296+00:00",
+        "age_hours": 181.16
+      },
+      {
+        "norad_id": 39260,
+        "name": "0 FENGYUN 3C",
+        "epoch_utc": "2026-12-21T09:31:48.243360+00:00",
+        "age_hours": 212.51
+      },
+      {
+        "norad_id": 43655,
+        "name": "0 HAIYANG 2B",
+        "epoch_utc": "2026-12-19T10:14:42.038016+00:00",
+        "age_hours": 259.79
+      },
+      {
+        "norad_id": 37781,
+        "name": "0 HAIYANG 2A",
+        "epoch_utc": "2026-12-18T16:10:04.851264+00:00",
+        "age_hours": 277.87
+      },
+      {
+        "norad_id": 39462,
+        "name": "0 FIA Radar 3",
+        "epoch_utc": "2026-12-18T11:01:23.418048+00:00",
+        "age_hours": 283.01
+      },
+      {
+        "norad_id": 44499,
+        "name": "0 GLOBAL-4",
+        "epoch_utc": "2026-12-17T16:56:33.683424+00:00",
+        "age_hours": 301.09
+      },
+      {
+        "norad_id": 55041,
+        "name": "0 SKYKRAFT-1",
+        "epoch_utc": "2026-12-17T07:53:40.265664+00:00",
+        "age_hours": 310.14
+      }
+    ]
+  },
+  "stage1_apogee_perigee": {
+    "num_satellites": 1000,
+    "total_possible_pairs": 999,
+    "surviving_pairs": 358,
+    "filtered_ratio": 0.641642,
+    "elapsed_s": 0.0006
+  },
+  "stage2_hoots": {
+    "input_pairs": 358,
+    "surviving_pairs": 221,
+    "eliminated_by_geometry": 137,
+    "bypassed_coplanar": 0,
+    "bypassed_high_ecc": 0,
+    "filtered_ratio": 0.382682,
+    "elapsed_s": 0.0016
+  },
+  "stage3_spatial_grid": {
+    "active_satellites": 222,
+    "num_steps": 4321,
+    "step_seconds": 20.0,
+    "avg_cell_size_km": 170.31,
+    "max_cell_size_km": 176.65,
+    "max_vrel_km_s": 16.165,
+    "sgp4_step_errors": 0,
+    "raw_neighbor_pair_steps": 182506,
+    "active_pair_hits": 183,
+    "propagation_elapsed_s": 0.3529,
+    "hashing_elapsed_s": 1.4673,
+    "total_elapsed_s": 1.8213
+  },
+  "stage4_smart_sieve": {
+    "input_hit_steps": 183,
+    "surviving_hit_steps": 2,
+    "merged_windows": 2,
+    "short_term_windows": 2,
+    "long_term_windows": 0,
+    "unique_pairs": 1,
+    "filtered_ratio": 0.989071,
+    "elapsed_s": 0.0002
+  },
+  "stage5_orekit": {
+    "input_windows": 2,
+    "refined_events": 2,
+    "short_term_events": 2,
+    "non_short_term_events": 0,
+    "within_threshold_short_term": 1,
+    "within_threshold_non_short_term": 0,
+    "elapsed_s": 0.9591
+  },
+  "total_coarse_elapsed_s": 1.8246,
+  "total_elapsed_s": 2.7839,
+  "events": [
+    {
+      "primary_norad": 46496,
+      "primary_name": "0 ICEYE-X7",
+      "secondary_norad": 57203,
+      "secondary_name": "0 OBJECT AP",
+      "primary_regime": "LEO_LOW",
+      "secondary_regime": "LEO_LOW",
+      "tca_utc": "2026-12-31T00:16:57.243397+00:00",
+      "tca_offset_s": 65685.3071,
+      "miss_distance_km": 0.104126,
+      "miss_distance_m": 104.126,
+      "relative_speed_km_s": 11.04525,
+      "rtn_r_m": -71.475,
+      "rtn_t_m": 50.699,
+      "rtn_n_m": -56.242,
+      "encounter_type": "SHORT_TERM",
+      "window_duration_s": 0.0,
+      "coarse_dmin_km": 0.104081,
+      "b_miss_m": 104.108,
+      "sigma_x_m": 213.308,
+      "sigma_y_m": 1239.383,
+      "mahalanobis_dist": 0.3406,
+      "in_dilution_region": true,
+      "hbr_exceeds_4sigmax": false,
+      "nasa_risk_level": "HIGH",
+      "pc_alfano_2005": 0.0007131673923602215,
+      "pc_max_alfriend_1999": 0.004798134469750741,
+      "pc_numeric_check": 0.0007131633605365978,
+      "pc_max_analytic_check": 0.00479813446975074,
+      "combined_radius_m": 20.0,
+      "primary_age_at_tca_h": 24.607,
+      "secondary_age_at_tca_h": 26.216,
+      "within_threshold": true
+    },
+    {
+      "primary_norad": 46496,
+      "primary_name": "0 ICEYE-X7",
+      "secondary_norad": 57203,
+      "secondary_name": "0 OBJECT AP",
+      "primary_regime": "LEO_LOW",
+      "secondary_regime": "LEO_LOW",
+      "tca_utc": "2026-12-31T01:03:50.745567+00:00",
+      "tca_offset_s": 68498.8092,
+      "miss_distance_km": 11.817807,
+      "miss_distance_m": 11817.807,
+      "relative_speed_km_s": 11.07964,
+      "rtn_r_m": -8988.061,
+      "rtn_t_m": 5290.896,
+      "rtn_n_m": 5557.133,
+      "encounter_type": "SHORT_TERM",
+      "window_duration_s": 0.0,
+      "coarse_dmin_km": 11.817797,
+      "b_miss_m": 11817.807,
+      "sigma_x_m": 215.518,
+      "sigma_y_m": 1262.218,
+      "mahalanobis_dist": 42.12611,
+      "in_dilution_region": false,
+      "hbr_exceeds_4sigmax": false,
+      "nasa_risk_level": "LOW",
+      "pc_alfano_2005": 0.0,
+      "pc_max_alfriend_1999": 3.0482113954410024e-07,
+      "pc_numeric_check": 0.0,
+      "pc_max_analytic_check": 3.0482113954410035e-07,
+      "combined_radius_m": 20.0,
+      "primary_age_at_tca_h": 25.388,
+      "secondary_age_at_tca_h": 26.997,
+      "within_threshold": false
+    }
+  ]
+}

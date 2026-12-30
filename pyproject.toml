@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "conjunction-screening"
+version = "0.1.0"
+description = "基于 TLE 与 Orekit 的多级卫星碰撞预警粗筛与精算教学原型"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "orekit-jpype>=12.0",
+    "sgp4>=2.23",
+    "numpy>=1.26",
+    "scipy>=1.12",
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+conjunction-screen = "conjunction.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/conjunction"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

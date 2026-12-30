@@ -1,0 +1,264 @@
+{
+  "reference_time_utc": "2026-12-30T06:03:20.620997+00:00",
+  "available_valid_tles": 1410,
+  "stage0": {
+    "total_raw": 1701,
+    "kept": 1410,
+    "malformed_or_checksum": 85,
+    "high_eccentricity": 0,
+    "low_perigee": 0,
+    "stale_epoch": 176,
+    "sgp4_init_error": 0,
+    "duplicate_norad": 30,
+    "max_tle_age_hours": 120.0,
+    "stale_examples": [
+      {
+        "norad_id": 43823,
+        "name": "0 GEO-KOMPSAT-2A",
+        "epoch_utc": "2026-12-24T09:36:59.463072+00:00",
+        "age_hours": 140.44
+      },
+      {
+        "norad_id": 59051,
+        "name": "0 METEOR M2-4",
+        "epoch_utc": "2026-12-23T04:35:17.387808+00:00",
+        "age_hours": 169.47
+      },
+      {
+        "norad_id": 46458,
+        "name": "0 JILIN-01 GAOFEN 3F",
+        "epoch_utc": "2026-12-22T19:48:15.656544+00:00",
+        "age_hours": 178.25
+      },
+      {
+        "norad_id": 64095,
+        "name": "0 COSMOS 2588",
+        "epoch_utc": "2026-12-22T16:52:53.923296+00:00",
+        "age_hours": 181.17
+      },
+      {
+        "norad_id": 39260,
+        "name": "0 FENGYUN 3C",
+        "epoch_utc": "2026-12-21T09:31:48.243360+00:00",
+        "age_hours": 212.53
+      },
+      {
+        "norad_id": 43655,
+        "name": "0 HAIYANG 2B",
+        "epoch_utc": "2026-12-19T10:14:42.038016+00:00",
+        "age_hours": 259.81
+      },
+      {
+        "norad_id": 37781,
+        "name": "0 HAIYANG 2A",
+        "epoch_utc": "2026-12-18T16:10:04.851264+00:00",
+        "age_hours": 277.89
+      },
+      {
+        "norad_id": 39462,
+        "name": "0 FIA Radar 3",
+        "epoch_utc": "2026-12-18T11:01:23.418048+00:00",
+        "age_hours": 283.03
+      },
+      {
+        "norad_id": 44499,
+        "name": "0 GLOBAL-4",
+        "epoch_utc": "2026-12-17T16:56:33.683424+00:00",
+        "age_hours": 301.11
+      },
+      {
+        "norad_id": 55041,
+        "name": "0 SKYKRAFT-1",
+        "epoch_utc": "2026-12-17T07:53:40.265664+00:00",
+        "age_hours": 310.16
+      }
+    ]
+  },
+  "step_comparison_n1000": [
+    {
+      "step_seconds": 10.0,
+      "num_steps": 8641,
+      "avg_cell_size_km": 96.1,
+      "raw_neighbor_pair_steps": 912970,
+      "active_pair_hits": 232291,
+      "short_term_windows": 802,
+      "long_term_windows": 6,
+      "prop_s": 3.427,
+      "hash_s": 15.742,
+      "sieve_s": 0.03,
+      "total_coarse_s": 19.91
+    },
+    {
+      "step_seconds": 20.0,
+      "num_steps": 4321,
+      "avg_cell_size_km": 177.3,
+      "raw_neighbor_pair_steps": 1601292,
+      "active_pair_hits": 258846,
+      "short_term_windows": 892,
+      "long_term_windows": 6,
+      "prop_s": 1.632,
+      "hash_s": 9.477,
+      "sieve_s": 0.034,
+      "total_coarse_s": 11.971
+    },
+    {
+      "step_seconds": 30.0,
+      "num_steps": 2881,
+      "avg_cell_size_km": 258.4,
+      "raw_neighbor_pair_steps": 2295785,
+      "active_pair_hits": 293373,
+      "short_term_windows": 1072,
+      "long_term_windows": 6,
+      "prop_s": 1.113,
+      "hash_s": 7.605,
+      "sieve_s": 0.047,
+      "total_coarse_s": 9.649
+    },
+    {
+      "step_seconds": 60.0,
+      "num_steps": 1441,
+      "avg_cell_size_km": 501.9,
+      "raw_neighbor_pair_steps": 4170387,
+      "active_pair_hits": 407290,
+      "short_term_windows": 2085,
+      "long_term_windows": 12,
+      "prop_s": 0.574,
+      "hash_s": 6.591,
+      "sieve_s": 0.054,
+      "total_coarse_s": 8.77
+    }
+  ],
+  "scale_results_step20s": [
+    {
+      "n": 250,
+      "total_pairs": 31125,
+      "s1_pairs": 8203,
+      "s1_filter_pct": 73.64,
+      "s1_s": 0.0004,
+      "s2_pairs": 5725,
+      "s2_filter_pct": 30.21,
+      "s2_s": 0.0053,
+      "s3_active_sats": 241,
+      "s3_prop_s": 0.3897,
+      "s3_hash_s": 1.6866,
+      "s3_hits": 17483,
+      "s4_s": 0.0047,
+      "s4_windows": 71,
+      "total_coarse_s": 2.1347,
+      "peak_rss_mb": 494.3
+    },
+    {
+      "n": 500,
+      "total_pairs": 124750,
+      "s1_pairs": 32034,
+      "s1_filter_pct": 74.32,
+      "s1_s": 0.0009,
+      "s2_pairs": 22124,
+      "s2_filter_pct": 30.94,
+      "s2_s": 0.0192,
+      "s3_active_sats": 500,
+      "s3_prop_s": 0.8144,
+      "s3_hash_s": 3.7083,
+      "s3_hits": 73541,
+      "s4_s": 0.0077,
+      "s4_windows": 270,
+      "total_coarse_s": 4.7355,
+      "peak_rss_mb": 494.3
+    },
+    {
+      "n": 750,
+      "total_pairs": 280875,
+      "s1_pairs": 72543,
+      "s1_filter_pct": 74.17,
+      "s1_s": 0.0015,
+      "s2_pairs": 50265,
+      "s2_filter_pct": 30.71,
+      "s2_s": 0.0389,
+      "s3_active_sats": 750,
+      "s3_prop_s": 1.1962,
+      "s3_hash_s": 6.3636,
+      "s3_hits": 160366,
+      "s4_s": 0.0178,
+      "s4_windows": 530,
+      "total_coarse_s": 8.0259,
+      "peak_rss_mb": 494.3
+    },
+    {
+      "n": 1000,
+      "total_pairs": 499500,
+      "s1_pairs": 126769,
+      "s1_filter_pct": 74.62,
+      "s1_s": 0.0019,
+      "s2_pairs": 87463,
+      "s2_filter_pct": 31.01,
+      "s2_s": 0.0701,
+      "s3_active_sats": 1000,
+      "s3_prop_s": 1.6205,
+      "s3_hash_s": 9.1465,
+      "s3_hits": 258846,
+      "s4_s": 0.0361,
+      "s4_windows": 898,
+      "total_coarse_s": 11.594,
+      "peak_rss_mb": 494.3
+    },
+    {
+      "n": 1410,
+      "total_pairs": 993345,
+      "s1_pairs": 254964,
+      "s1_filter_pct": 74.33,
+      "s1_s": 0.0044,
+      "s2_pairs": 178340,
+      "s2_filter_pct": 30.05,
+      "s2_s": 0.1444,
+      "s3_active_sats": 1410,
+      "s3_prop_s": 2.3791,
+      "s3_hash_s": 14.1905,
+      "s3_hits": 518471,
+      "s4_s": 0.0769,
+      "s4_windows": 1817,
+      "total_coarse_s": 18.9711,
+      "peak_rss_mb": 617.3
+    }
+  ],
+  "power_law_fits": {
+    "s1_s": {
+      "c": 2.6166884010089953e-07,
+      "alpha": 1.315,
+      "pred_30k_s": 0.2
+    },
+    "s2_s": {
+      "c": 1.4792773904447098e-07,
+      "alpha": 1.894,
+      "pred_30k_s": 44.9
+    },
+    "s3_prop_s": {
+      "c": 0.001276315218001533,
+      "alpha": 1.036,
+      "pred_30k_s": 55.7
+    },
+    "s3_hash_s": {
+      "c": 0.001779907879033849,
+      "alpha": 1.237,
+      "pred_30k_s": 611.6
+    },
+    "s4_s": {
+      "c": 4.0966620269884583e-07,
+      "alpha": 1.642,
+      "pred_30k_s": 9.2
+    },
+    "total_coarse_s": {
+      "c": 0.0019815088092688736,
+      "alpha": 1.258,
+      "pred_30k_s": 850.9
+    }
+  },
+  "extrapolation_30k_single_core_step20s": {
+    "stage_sum_estimate_s": 721.6,
+    "stage_sum_estimate_min": 12.03,
+    "direct_total_fit_s": 850.9,
+    "estimated_s1_pairs": 115498619,
+    "estimated_s2_pairs": 80787969,
+    "estimated_s2_keyset_ram_gb_approx": 6.02,
+    "note": "按真实 CelesTrak active 分布单核纯 Python 空间哈希外推（step=20s, 24h）。注意：当 Stage 2 存活对数达数亿级时，Python set[int] 存储 allowed_key_set 会触发显著内存压力，生产级 3 万目标应采用 README 后续扩展建议中的分块/位图/壳层分桶+多进程优化。"
+  }
+}
